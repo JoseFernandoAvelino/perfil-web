@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Usuário - Desafio Web</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <img id="avatar" src="https://static.corinthians.com.br/uploads/16819155334a5cfa9281924139db466a8a19291aff.jpg" alt="Foto de perfil do usuário">
+        <h1>José Fernando Avelino</h1>
+        <p class="profissao">Estudante de Engenharia de Software</p>
+
+        <nav>
+            <ul>
+                <li><a href="#conteudo-principal">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="https://github.com/JoseFernandoAvelino" target="_blank">GitHub</a>
+            </ul>
+        </nav>
+        <button id="btn-tema">Alternar Tema</button>
+    </header>
+
+    <main id="conteudo-principal">
+        <h2>Minhas Habilidades</h2>
+
+        <div class="container-cards">
+            </article> <article class="card">
+                <h3>HTML5</h3>
+                <p>Estruturação de páginas modernas e semânticas.</p>
+                <span class="nivel">Intermediário</span>
+            </article>
+
+            </article> <article class="card">
+                <h3>CSS3</h3>
+                <p>Estilização com Flexbox, Grid e variáveis.</p>
+                <span class="nivel">Intermediário</span>
+            </article:>
+
+            </article> <article class="card">
+                <h3>JavaScript</h3>
+                <p>Manipulação de DOM e lógica de programação</p>
+                <span class="nivel">Intermediário</span>
+            </article>
+        </div>
+    </main>
+
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <form id="form-contato">
+            <div class="campo">
+                <label for="nome">Nome:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="campo">
+                <label for="assunto">Assunto:</label>
+                <select id="assunto" name="assunto">
+                    <option value="duvida">Dúvida</option>
+                    <option value="projeto">Projeto</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+                <div id="contador-caracteres">0 / 300</div>
+            </div>
+
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido para Monitoria Web</p>
+    </footer>
+</body>
+</html>
